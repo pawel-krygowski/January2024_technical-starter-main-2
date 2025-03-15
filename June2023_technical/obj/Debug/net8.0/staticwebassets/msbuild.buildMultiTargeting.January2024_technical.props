@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/January2024_technical.props" />
+</Project>
