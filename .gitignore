@@ -1,0 +1,24 @@
+# Local IDE and build output
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local SQLite data and journals
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Local environment and upgrade artifacts
+.env
+.env.*
+!.env.example
+UpgradeLog.htm
+UpgradeLog*.xml
+Backup/
+.DS_Store
+Thumbs.db
